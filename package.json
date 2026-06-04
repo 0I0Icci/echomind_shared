@@ -1,0 +1,31 @@
+{
+  "name": "@0I0Icci/echomind-shared",
+  "version": "1.0.0",
+  "description": "EchoMind shared data: communication styles, MBTI cognitive functions, dialogue state definitions",
+  "main": "dist/index.cjs",
+  "browser": "dist/index.browser.js",
+  "module": "src/index.js",
+  "files": [
+    "dist/",
+    "src/"
+  ],
+  "scripts": {
+    "build": "node build.js",
+    "prepare": "node build.js"
+  },
+  "keywords": [
+    "echomind",
+    "mbti",
+    "communication-style",
+    "growth-coach"
+  ],
+  "license": "MIT",
+  "private": false,
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0I0Icci/echomind-shared.git"
+  }
+}
