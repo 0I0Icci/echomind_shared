@@ -1,4 +1,4 @@
-# echomind-shared
+# echomind_shared
 
 EchoMind 公共数据包 — 沟通风格、MBTI 认知功能、对话状态定义。
 
